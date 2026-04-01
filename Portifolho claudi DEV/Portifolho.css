@@ -43,7 +43,7 @@ main {
 }
 
 .content { 
-        background-color:rgb(141, 141, 139);
+        background-color: #f4f4f4;
         padding: 40px;
         border-radius: 10px;
         color: rgb(15, 13, 13) ;
